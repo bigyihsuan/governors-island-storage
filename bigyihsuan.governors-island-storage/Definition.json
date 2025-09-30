@@ -1,0 +1,17 @@
+{
+  "manifestVersion": 7,
+  "id": "bigyihsuan.governors-island-storage",
+  "name": "Governors Island Storage",
+  "version": "1.0.0",
+  "requires": [
+    {
+      "id": "Zamu.StrangeCustoms",
+      "notBefore": "1.10.25017.313"
+    }
+  ],
+  "mixintos": {
+    "game-graph":[
+      "file(game-graph.json)"
+    ]
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "tracks": {
+    "nodes": {
+      "Nbyh-gis_zrj": {
+        "position": { "x": 7341.744, "y": 541.4252, "z": 5592.382 },
+        "rotation": { "x": 359.581543, "y": 83.17933, "z": 0.0217074957 },
+        "flipSwitchStand": false
+      },
+      "Nbyh-gis_uxc": {
+        "position": { "x": 7622.781, "y": 543.8883, "z": 5707.00732 },
+        "rotation": { "x": 359.4586, "y": 66.08513, "z": 359.974426 },
+        "flipSwitchStand": false
+      },
+      "Nbyh-gis_btt": {
+        "position": { "x": 7788.75342, "y": 545.6033, "z": 5780.428 },
+        "rotation": { "x": 359.4586, "y": 66.08513, "z": 359.9744 },
+        "flipSwitchStand": false
+      },
+      "Nbyh-gis_0dn": {
+        "position": { "x": 7381.58936, "y": 542.1262, "z": 5602.067 },
+        "rotation": { "x": 0.0, "y": 249.997162, "z": 0.0 },
+        "flipSwitchStand": true
+      },
+      "Nbyh-gis_b37": {
+        "position": { "x": 7527.987, "y": 542.876648, "z": 5662.41 },
+        "rotation": { "x": 359.458, "y": 63.381, "z": 0.0 },
+        "flipSwitchStand": false
+      },
+      "Nbyh-gis_ext": {
+        "position": { "x": 7796.319, "y": 542.1262, "z": 5752.951 },
+        "rotation": { "x": 0.0, "y": 249.997162, "z": 0.0 },
+        "flipSwitchStand": false
+      },
+      "Nbyh-gis_8pq": {
+        "position": { "x": 7402.81152, "y": 542.1262, "z": 5606.787 },
+        "rotation": { "x": 0.0, "y": 260.093628, "z": 0.0 },
+        "flipSwitchStand": true
+      },
+      "Nbyh-gis_l0s": {
+        "position": { "x": 7422.85156, "y": 542.1262, "z": 5610.287 },
+        "rotation": { "x": 0.0, "y": 260.093628, "z": 0.0 },
+        "flipSwitchStand": true
+      },
+      "Nbyh-gis_ev8": {
+        "position": { "x": 7423.54736, "y": 542.1262, "z": 5612.80664 },
+        "rotation": { "x": 0.0, "y": 249.997162, "z": 0.0 },
+        "flipSwitchStand": false
+      },
+      "Nbyh-gis_ebf": {
+        "position": { "x": 7444.85254, "y": 542.1262, "z": 5615.79932 },
+        "rotation": { "x": 0.0, "y": 249.997162, "z": 0.0 },
+        "flipSwitchStand": false
+      },
+      "Nbyh-gis_xdi": {
+        "position": { "x": 7776.8667, "y": 542.1262, "z": 5741.417 },
+        "rotation": { "x": 0.0, "y": 249.997162, "z": 0.0 },
+        "flipSwitchStand": false
+      },
+      "Nbyh-gis_817": null,
+      "Nbyh-gis_vs0": {
+        "position": { "x": 7752.40771, "y": 542.1262, "z": 5727.747 },
+        "rotation": { "x": 0.0, "y": 249.997162, "z": 0.0 },
+        "flipSwitchStand": false
+      },
+      "Nbyh-gis_dcg": {
+        "position": { "x": 7445.61, "y": 542.1262, "z": 5613.931 },
+        "rotation": { "x": 0.0, "y": 260.093628, "z": 0.0 },
+        "flipSwitchStand": false
+      },
+      "N5uh": {
+        "position": { "x": 7287.48926, "y": 540.9298, "z": 5593.687 },
+        "rotation": { "x": 359.581, "y": 86.1489944, "z": 0.0 },
+        "flipSwitchStand": false
+      },
+      "Nbyh-gis_pnr": {
+        "position": { "x": 7466.976, "y": 542.1262, "z": 5619.196 },
+        "rotation": { "x": 0.0, "y": 249.997162, "z": 0.0 },
+        "flipSwitchStand": false
+      },
+      "Nbyh-gis_bb7": null,
+      "Nbyh-gis_smv": {
+        "position": { "x": 7755.294, "y": 542.1262, "z": 5726.80566 },
+        "rotation": { "x": 0.0, "y": 239.571671, "z": 0.0 },
+        "flipSwitchStand": false
+      },
+      "Nbyh-gis_a7r": null,
+      "Nbyh-gis_w8a": null,
+      "Nbyh-gis_urg": {
+        "position": { "x": 7772.73975, "y": 542.1262, "z": 5737.005 },
+        "rotation": { "x": 0.0, "y": 239.579071, "z": 0.0 },
+        "flipSwitchStand": false
+      },
+      "Nbyh-gis_5ky": {
+        "position": { "x": 7797.432, "y": 542.1262, "z": 5751.546 },
+        "rotation": { "x": 0.0, "y": 239.57843, "z": 0.0 },
+        "flipSwitchStand": false
+      },
+      "Nbyh-gis_0ad": null,
+      "Nbyh-gis_a4l": null,
+      "Nbyh-gis_g5k": {
+        "position": { "x": 7937.173, "y": 542.1262, "z": 5804.24072 },
+        "rotation": { "x": 0.0, "y": 249.997162, "z": 0.0 },
+        "flipSwitchStand": false
+      },
+      "Nbyh-gis_3rk": null,
+      "Nbyh-gis_c2k": {
+        "position": { "x": 7816.052, "y": 542.1262, "z": 5760.15 },
+        "rotation": { "x": 0.0, "y": 249.931671, "z": 0.0 },
+        "flipSwitchStand": false
+      },
+      "Nbyh-gis_phq": {
+        "position": { "x": 7726.405, "y": 542.1262, "z": 5713.62939 },
+        "rotation": { "x": 0.0, "y": 249.997162, "z": 0.0 },
+        "flipSwitchStand": false
+      },
+      "Nbyh-gis_zdc": null
+    },
+    "segments": {
+      "Sbyh-gis_slc": {
+        "style": "Standard",
+        "trackClass": "Branch",
+        "startId": "Nbyh-gis_zrj",
+        "endId": "N5uh",
+        "priority": 0,
+        "speedLimit": 0,
+        "groupId": null
+      },
+      "Sbyh-gis_8wp": {
+        "style": "Standard",
+        "trackClass": "Branch",
+        "startId": "Nbyh-gis_ext",
+        "endId": "Nbyh-gis_0dn",
+        "priority": 0,
+        "speedLimit": 0,
+        "groupId": null
+      },
+      "Sbyh-gis_k3i": {
+        "style": "Standard",
+        "trackClass": "Branch",
+        "startId": "Nbyh-gis_zrj",
+        "endId": "Nbyh-gis_0dn",
+        "priority": 0,
+        "speedLimit": 0,
+        "groupId": null
+      },
+      "Sbyh-gis_vlp": {
+        "style": "Standard",
+        "trackClass": "Branch",
+        "startId": "Nbyh-gis_8pq",
+        "endId": "Nbyh-gis_0dn",
+        "priority": 0,
+        "speedLimit": 0,
+        "groupId": null
+      },
+      "Sbyh-gis_x4s": {
+        "style": "Standard",
+        "trackClass": "Branch",
+        "startId": "Nbyh-gis_l0s",
+        "endId": "Nbyh-gis_8pq",
+        "priority": 0,
+        "speedLimit": 0,
+        "groupId": null
+      },
+      "Sbyh-gis_70u": {
+        "style": "Standard",
+        "trackClass": "Branch",
+        "startId": "Nbyh-gis_ev8",
+        "endId": "Nbyh-gis_8pq",
+        "priority": 0,
+        "speedLimit": 0,
+        "groupId": null
+      },
+      "Sbyh-gis_ryb": {
+        "style": "Standard",
+        "trackClass": "Branch",
+        "startId": "Nbyh-gis_ebf",
+        "endId": "Nbyh-gis_l0s",
+        "priority": 0,
+        "speedLimit": 0,
+        "groupId": null
+      },
+      "Sbyh-gis_qlu": {
+        "style": "Standard",
+        "trackClass": "Branch",
+        "startId": "Nbyh-gis_xdi",
+        "endId": "Nbyh-gis_ev8",
+        "priority": 0,
+        "speedLimit": 0,
+        "groupId": null
+      },
+      "Sbyh-gis_yue": {
+        "style": "Standard",
+        "trackClass": "Branch",
+        "startId": "Nbyh-gis_vs0",
+        "endId": "Nbyh-gis_ebf",
+        "priority": 0,
+        "speedLimit": 0,
+        "groupId": null
+      },
+      "Sbyh-gis_k4b": {
+        "style": "Standard",
+        "trackClass": "Branch",
+        "startId": "Nbyh-gis_dcg",
+        "endId": "Nbyh-gis_l0s",
+        "priority": 0,
+        "speedLimit": 0,
+        "groupId": null
+      },
+      "siz0fa": {
+        "style": "Standard",
+        "trackClass": "Branch",
+        "startId": "zosjgh",
+        "endId": "N5uh",
+        "priority": 0,
+        "speedLimit": 0,
+        "groupId": "s2"
+      },
+      "Sjh7": {
+        "style": "Standard",
+        "trackClass": "Branch",
+        "startId": "N5uh",
+        "endId": "N4am",
+        "priority": 0,
+        "speedLimit": 0,
+        "groupId": "s2"
+      },
+      "Sbyh-gis_b6r": {
+        "style": "Standard",
+        "trackClass": "Branch",
+        "startId": "Nbyh-gis_pnr",
+        "endId": "Nbyh-gis_dcg",
+        "priority": 0,
+        "speedLimit": 0,
+        "groupId": null
+      },
+      "Sbyh-gis_wn2": null,
+      "Sbyh-gis_cxt": null,
+      "Sbyh-gis_axf": null,
+      "Sbyh-gis_scw": null,
+      "Sbyh-gis_ewd": {
+        "style": "Standard",
+        "trackClass": "Branch",
+        "startId": "Nbyh-gis_urg",
+        "endId": "Nbyh-gis_smv",
+        "priority": 0,
+        "speedLimit": 0,
+        "groupId": null
+      },
+      "Sbyh-gis_y7q": null,
+      "Sbyh-gis_gmz": null,
+      "Sbyh-gis_7r8": null,
+      "Sbyh-gis_2b8": null,
+      "Sbyh-gis_pvz": null,
+      "Sbyh-gis_3xw": {
+        "style": "Standard",
+        "trackClass": "Branch",
+        "startId": "Nbyh-gis_g5k",
+        "endId": "Nbyh-gis_c2k",
+        "priority": 0,
+        "speedLimit": 0,
+        "groupId": null
+      },
+      "Sbyh-gis_v7p": {
+        "style": "Standard",
+        "trackClass": "Branch",
+        "startId": "Nbyh-gis_5ky",
+        "endId": "Nbyh-gis_xdi",
+        "priority": 0,
+        "speedLimit": 0,
+        "groupId": null
+      },
+      "Sbyh-gis_fei": null,
+      "Sbyh-gis_cmx": null,
+      "Sbyh-gis_djk": null,
+      "Sbyh-gis_3ya": {
+        "style": "Standard",
+        "trackClass": "Branch",
+        "startId": "Nbyh-gis_c2k",
+        "endId": "Nbyh-gis_ext",
+        "priority": 0,
+        "speedLimit": 0,
+        "groupId": null
+      },
+      "Sbyh-gis_x3h": {
+        "style": "Standard",
+        "trackClass": "Branch",
+        "startId": "Nbyh-gis_5ky",
+        "endId": "Nbyh-gis_c2k",
+        "priority": 0,
+        "speedLimit": 0,
+        "groupId": null
+      },
+      "Sbyh-gis_nbx": {
+        "style": "Standard",
+        "trackClass": "Branch",
+        "startId": "Nbyh-gis_vs0",
+        "endId": "Nbyh-gis_urg",
+        "priority": 0,
+        "speedLimit": 0,
+        "groupId": null
+      },
+      "Sbyh-gis_guj": null,
+      "Sbyh-gis_anx": {
+        "style": "Standard",
+        "trackClass": "Branch",
+        "startId": "Nbyh-gis_urg",
+        "endId": "Nbyh-gis_5ky",
+        "priority": 0,
+        "speedLimit": 0,
+        "groupId": null
+      },
+      "Sbyh-gis_zyk": null,
+      "Sbyh-gis_su0": null,
+      "Sbyh-gis_v6s": {
+        "style": "Standard",
+        "trackClass": "Branch",
+        "startId": "Nbyh-gis_phq",
+        "endId": "Nbyh-gis_pnr",
+        "priority": 0,
+        "speedLimit": 0,
+        "groupId": null
+      },
+      "Sbyh-gis_cgu": {
+        "style": "Standard",
+        "trackClass": "Branch",
+        "startId": "Nbyh-gis_phq",
+        "endId": "Nbyh-gis_smv",
+        "priority": 0,
+        "speedLimit": 0,
+        "groupId": null
+      },
+      "Sbyh-gis_9a8": null
+    },
+    "spans": {}
+  },
+  "splineys": {},
+  "scenery": {}
+}
